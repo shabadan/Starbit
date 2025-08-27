@@ -1254,7 +1254,7 @@ namespace startbit {
                 break;
             case startbit_touchKeyPort.port3:
                 if (P14_ad > 0xA)
-                    status = 1
+                    status = 1;
                 else
                     status = 0;
                 break;
